@@ -1,9 +1,9 @@
-## Cloudmobi SDK for iOS
+## Yeahmobi SDK for iOS
 
 * Basic Integration Guide
-  * [Cloudmobi iOS Integration Guide](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Integration_Guide(EN).md)
-  * [Cloudmobi iOS SDK Download(please read integration guide first) ](https://github.com/cloudmobi/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
-  * [iOS Release Notes](https://github.com/cloudmobi/iOS-SDK/blob/master/iOS_SDK_Release_Notes.md)
+  * [Yeahmobi iOS Integration Guide](https://github.com/yeahmobiSDK/iOS-SDK/blob/master/iOS_SDK_Integration_Guide(EN).md)
+  * [Yeahmobi iOS SDK Download(please read integration guide first) ](https://github.com/yeahmobiSDK/iOS-SDK/blob/master/(CT)iOS-SDK.zip)
+  * [iOS Release Notes](https://github.com/yeahmobiSDK/iOS-SDK/blob/master/iOS_SDK_Release_Notes.md)
 
 * Mediation Partners
   * [Integrating Admob Mediation](https://github.com/cloudmobi/iOS-SDK/blob/master/Admob_Mediation_Integration_iOS.md)
